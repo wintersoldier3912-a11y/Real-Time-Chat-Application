@@ -1,0 +1,5 @@
+{
+  "name": "StreamLine Chat",
+  "description": "A real-time, high-performance chat application featuring instant messaging, room management, live participant lists, and typing indicators using WebSockets.",
+  "requestFramePermissions": []
+}
